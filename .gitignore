@@ -1,0 +1,18 @@
+
+# IntelliJ
+.idea/
+
+# Backend - Java / Maven
+backend/target/
+backend/BOOT-INF/
+backend/container-app.jar
+
+# Frontend - Node / Vite
+frontend/node_modules/
+frontend/dist/
+
+# Environment files containing secrets
+.env
+.env.*
+!.env.example
+!frontend/.env.development
